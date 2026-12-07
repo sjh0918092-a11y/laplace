@@ -112,3 +112,8 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# 로직 테스트 프로젝트 (Unity가 자동으로 만드는 csproj와 별개로 직접 관리)
+!/LogicTests/**/*.csproj
+/LogicTests/**/[Bb]in/
+/LogicTests/**/[Oo]bj/
